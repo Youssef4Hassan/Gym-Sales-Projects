@@ -19,11 +19,14 @@ This data analysis project aims to provide insight into sales performance Produc
 - Step 1 : Open power query editor & in view tab under Data preview section, check "column distribution", "column quality" & "column profile" options.
 - Step 2 : Also Check Data quality by use Captlize Each Word & Trim, detect Data type".
 - 
-         (https://github.com/user-attachments/assets/26e14085-23fb-441d-92df-6795f7c625f2)
+  <img width="1920" height="1020" alt="Clean Data" src="https://github.com/user-attachments/assets/9f0cc0cb-dbab-482d-8064-24a5476cf861" />
+
+
 
 - Step 3 : Merge Queries to denormalized data & make Relocated in Fact table".
 
-        ![denormalized data](https://github.com/user-attachments/assets/2084ce0e-fccb-4a3e-9498-cfe26fb08e60)
+  <img width="1920" height="1025" alt="Mearge query (Data preparation)" src="https://github.com/user-attachments/assets/f4d5c022-aa95-44e1-9481-d1e6c8b40ae0" />
+
 
 #### Load Data and create data model
 
@@ -35,11 +38,34 @@ This data analysis project aims to provide insight into sales performance Produc
 
 #### Data Analysis
 
-.
+###### Revenue Measures
+Revenue Over time
+Revenue By Country Name 
+Revenue By Category 
+Revenue By Business Type
 
 ![Caluclation by DAX](https://github.com/user-attachments/assets/bbbd1e0b-3240-4b87-8198-ab18da415ae4)
 
-- Step 7 : Build Revenue Dashboard 
+###### Customres Measures
+#customers By month
+#customers By Business Type
+#customers By Continent
+distinguishing between new and returning customers in both sales and orders
+
+<img width="1182" height="238" alt="Screenshot 2026-12-07 181840" src="https://github.com/user-attachments/assets/b60bb279-4dfb-442c-9070-6145ea2b0b22" />
+
+
+###### Return Measures
+
+Order & Customer return by subcategory
+Order & Customer return by month
+Order & Customer return by Region
+
+<img width="1382" height="103" alt="Screenshot 2026-12-07 182039" src="https://github.com/user-attachments/assets/fa83d908-b3ab-4e4f-8394-1353e19031e7" />
+
+#### Data Visualize
+
+- Step 1 : Build Revenue Dashboard 
 Create Four Card (Revenue,Profit,cost,Quantity)
 Which insights
 Revenue Over time
@@ -47,24 +73,34 @@ Revenue By Country Name
 Revenue By Category 
 Revenue By Business Type
 
+Determine Most Sales Over Time
+Determine Most Sales Country Name
+Determine Most Sales Category
+Determine Most Sales Business Type
+
+
+
 ![Revenue Dashboard](https://github.com/user-attachments/assets/5aba1960-e598-4b47-992c-1a83bd92de29)
 . 
-- Step 8 : Visual filters (Slicers) were added for Two fields named "Year", "Continent", creat arrow trend to provide change year-over-year.
+- Step 2 : Visual filters (Slicers) were added for Two fields named "Year", "Continent", creat arrow trend to provide change year-over-year.
+
+  Determine Are We increase or decrease over years
 
 ![year-over-year](https://github.com/user-attachments/assets/578feaa1-5729-4335-8716-e3d4082bb200)
 
-- Step 9 : Create Root Cause analysis for Category To Know More detailed to each category  &summary.
+- Step 3: Create Root Cause analysis for Category to Know More detailed to each category & summary aim to more details about each product and know most product sales, most product return
+- 
+  <img width="1224" height="674" alt="product analysis" src="https://github.com/user-attachments/assets/1c5697a9-553b-445c-af16-72bb241efc5f" />
 
-![product analysis](https://github.com/user-attachments/assets/5dbdded5-879f-45f6-9a9a-023c2ee9da67)
+<img width="1472" height="936" alt="Screenshot 2026-12-07 182425" src="https://github.com/user-attachments/assets/9a75826e-2786-49de-8d35-b04ce79f2a48" />
 
+Create Root Cause analysis for Demographic to Know More detailed to Region which can determine most region sales 
+and return
 
-![Filters](https://github.com/user-attachments/assets/8021f6bb-4495-4f86-9b22-8e9d2b1379fb)
+<img width="1660" height="807" alt="Screenshot 2026-12-07 182329" src="https://github.com/user-attachments/assets/b5b9ae11-cdff-4861-a5b6-e094988730e8" />
 
-![summary](https://github.com/user-attachments/assets/bb3a1f04-97e6-49b7-9ad0-306c7b7e4202)
-
-![locations analysis](https://github.com/user-attachments/assets/6dcee92a-379b-4256-8deb-fffd14001e75)
-           
-- Step 10 : Build Customer analysis Dashboard 
+        
+- Step 4 : Build Customer analysis Dashboard 
 Create Four Card (Revenue,#customers,#Ordes,Quantity)
 Which insights
 Churn analysis
@@ -81,7 +117,7 @@ distinguishing between new and returning customers in both sales and orders
 
 - Visual filters (Slicers) were added for Two fields named "Year", "Country Name", creat arrow trend to provide change year-over-year..
 
-- Step 13 : Bulild return analysis Dashboard
+- Step 5 : Bulild return analysis Dashboard
 Create Four Card (Revenue return,#customers return,#Ordes return,Quantity return)
 Which insights
 Order & Customer return by subcategory
