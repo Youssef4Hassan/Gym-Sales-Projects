@@ -1,4 +1,4 @@
-#Product's supplement Sales Analysis
+# Product's supplement Sales Analysis
 
 
 
@@ -9,24 +9,33 @@ This data analysis project aims to provide insight into sales performance Produc
 
 ## Steps followed 
 
-- Step 1 : Load data into Power BI Desktop From dataset is a Excel file.
+#### Data Extracting
+ Load data into Power BI Desktop From dataset is a Excel file.
+ 
 ![Step 1](https://github.com/user-attachments/assets/9641c878-31f5-4f14-8ad2-7cd320a72954)
-- Step 2 : Open power query editor & in view tab under Data preview section, check "column distribution", "column quality" & "column profile" options.
-- Step 3 : Also Check Data quality by use Captlize Each Word & Trim, detect Data type".
-![Step 3](https://github.com/user-attachments/assets/26e14085-23fb-441d-92df-6795f7c625f2)
 
-- Step 4 : Merge Queries to denormalized data & make Relocated in Fact table".
+#### Data Preparation and Cleaning
 
-![denormalized data](https://github.com/user-attachments/assets/2084ce0e-fccb-4a3e-9498-cfe26fb08e60)
+- Step 1 : Open power query editor & in view tab under Data preview section, check "column distribution", "column quality" & "column profile" options.
+- Step 2 : Also Check Data quality by use Captlize Each Word & Trim, detect Data type".
+- 
+         (https://github.com/user-attachments/assets/26e14085-23fb-441d-92df-6795f7c625f2)
 
+- Step 3 : Merge Queries to denormalized data & make Relocated in Fact table".
 
-- Step 5 : load data into data model make star schema model to help us in calculation")
+        ![denormalized data](https://github.com/user-attachments/assets/2084ce0e-fccb-4a3e-9498-cfe26fb08e60)
+
+#### Load Data and create data model
+
+ load data into data model make star schema model to help us in calculation")
 
 ![Load Data](https://github.com/user-attachments/assets/e4b7a6ce-0c4d-4efc-b1dd-0947e8563b84)
 
 ![Data Model](https://github.com/user-attachments/assets/d1fd614a-a3f0-4989-a50e-3b7d4dc2a9c1)
 
-- Step 6 : make Caluclation by DAX .
+#### Data Analysis
+
+.
 
 ![Caluclation by DAX](https://github.com/user-attachments/assets/bbbd1e0b-3240-4b87-8198-ab18da415ae4)
 
