@@ -65,9 +65,9 @@ Order & Customer return by Region
 
 #### Data Visualize
 
-- Step 1 : Build Revenue Dashboard 
+- ###### Revenue Dashboard 
 Create Four Card (Revenue,Profit,cost,Quantity)
-Which insights
+insights
 Revenue Over time
 Revenue By Country Name 
 Revenue By Category 
@@ -82,13 +82,15 @@ Determine Most Sales Business Type
 
 ![Revenue Dashboard](https://github.com/user-attachments/assets/5aba1960-e598-4b47-992c-1a83bd92de29)
 . 
-- Step 2 : Visual filters (Slicers) were added for Two fields named "Year", "Continent", creat arrow trend to provide change year-over-year.
+- ###### Visual filters (Slicers)
+- were added for Two fields named "Year", "Continent", creat arrow trend to provide change year-over-year.
 
   Determine Are We increase or decrease over years
 
 ![year-over-year](https://github.com/user-attachments/assets/578feaa1-5729-4335-8716-e3d4082bb200)
 
-- Step 3: Create Root Cause analysis for Category to Know More detailed to each category & summary aim to more details about each product and know most product sales, most product return
+- ###### Root Cause analysis
+- for Category to Know More detailed to each category & summary aim to more details about each product and know most product sales, most product return
 - 
   <img width="1224" height="674" alt="product analysis" src="https://github.com/user-attachments/assets/1c5697a9-553b-445c-af16-72bb241efc5f" />
 
@@ -100,15 +102,16 @@ and return
 <img width="1660" height="807" alt="Screenshot 2026-12-07 182329" src="https://github.com/user-attachments/assets/b5b9ae11-cdff-4861-a5b6-e094988730e8" />
 
         
-- Step 4 : Build Customer analysis Dashboard 
+- ###### Customer analysis Dashboard 
 Create Four Card (Revenue,#customers,#Ordes,Quantity)
-Which insights
-Churn analysis
-orders frequency 
+insights
+Churn analysis (to know are we gain customer or lose )
+orders frequency (to know are customer take order more than one time )
 #customers By month
 #customers By Business Type
 #customers By Continent
 distinguishing between new and returning customers in both sales and orders
+to know are customers 
 
 ![Customer analysis Dashboard](https://github.com/user-attachments/assets/cc4ff429-2f4a-49b5-9dd5-b8624e28980a)
 
@@ -117,12 +120,16 @@ distinguishing between new and returning customers in both sales and orders
 
 - Visual filters (Slicers) were added for Two fields named "Year", "Country Name", creat arrow trend to provide change year-over-year..
 
-- Step 5 : Bulild return analysis Dashboard
+- ###### Return analysis Dashboard
 Create Four Card (Revenue return,#customers return,#Ordes return,Quantity return)
-Which insights
+insights
 Order & Customer return by subcategory
 Order & Customer return by month
 Order & Customer return by Region
+
+Determine Most Sales Over Time
+Determine Most Sales sub_Category
+Determine Most Sales Region
 
 
 distinguishing between Oreder and customer returning customers By bookmarks 
