@@ -1,18 +1,13 @@
- Sales-Dashboard
+#Product's supplement Sales Analysis
 
 
 
 ## Problem Statement
 
-This dashboard helps stakeholders gain insights into sales performance.
-It highlights top-performing locations and peak purchase times, along with year-over-year comparisons to identify trends in sales growth or decline. Stakeholders can track areas and times that show improvement.
-
-The dashboard also includes churn analysis, distinguishing between new and returning customers in both sales and orders. Additionally, it provides a return analysis, offering visibility into which products are most frequently returned and from which locations. This allows stakeholders to identify weak points and uncover the root causes behind these returns.
-
-Finally, the dashboard features a root cause analysis by category, helping identify the best-performing products that drive category sales. A summary for each product is also provided for more detailed insights.
+This data analysis project aims to provide insight into sales performance Product's supplement over past years.by analyzing data determine problems: product returns and their impact on net sales. Through data analysis, we aimed to identify the  some products had higher return rates because they were purchased more frequently by certain customer segments than others, We also identified differences in the regions where these products were sold we can adjust customer and geographic targeting through marketing strategy to reduce returns and increase sales.,customers were purchasing less frequently, while most purchases came from new customers. By changing the marketing strategy, we managed to attract more customers and retain existing ones, encouraging them to purchase again. Currently, we are working on reducing customer loss through more accurate marketing targeting
 
 
-### Steps followed 
+## Steps followed 
 
 - Step 1 : Load data into Power BI Desktop From dataset is a Excel file.
 ![Step 1](https://github.com/user-attachments/assets/9641c878-31f5-4f14-8ad2-7cd320a72954)
